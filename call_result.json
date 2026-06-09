@@ -1,0 +1,19 @@
+{
+  "customer_name": "Alex",
+  "phone_number": "+15144020223",
+  "outcome": "do not call again",
+  "appointment_time": null,
+  "callback_time": null,
+  "notes": "Customer requested to not be called again.",
+  "transcript": [
+    {
+      "agent": "Hi, is this Alex? This is an AI assistant calling on behalf of Maple Carpet & Flooring. I'm reaching out to let you know about our weekend sale\u201440% off on flooring! Would you like to book a free in-home measure appointment?"
+    },
+    {
+      "customer": "plno, im not interested, please do not call me again"
+    },
+    {
+      "agent": "I apologize for the inconvenience. I will make sure you are not contacted again. Have a great day!"
+    }
+  ]
+}
